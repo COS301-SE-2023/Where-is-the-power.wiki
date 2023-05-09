@@ -14,10 +14,29 @@ By means of a map, areas will be coloured in on the map to indicate the status o
 - ### Registered User
    - Everything a normal user can do.
    - This user can report problems in an area, while a normal user can not.
+   - Receives push-notifications (mobile).
+
 # Functional Requirements
 ## Use Cases
 ### Service Contracts
 ## Requirements
+- Open maps with loadshedding colours overlay
+   - Colour overlay
+   - Getting load shedding times for areas
+   - Average uptime of an area
+   - Click on area
+   - Display load shedding INFO
+   - Transition colour area for when load shedding 
+- Report power issues for an area 
+   - Report area down
+   - Show where power is having trouble unrelated to Load shedding
+   - Heatmap of reports
+   - A report is valid for 30 minutes and requires a new report
+   - Ask user if report is still valid
+
+- Navigation
+   - ETA based on loadshedding
+   - Route alterations to avoid load shedding
 
 ## Subsystems
 
