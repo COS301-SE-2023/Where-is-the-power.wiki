@@ -40,6 +40,10 @@ By means of a map, areas will be coloured in on the map to indicate the status o
 
 ## Subsystems
 
-# Quality Requirements
+# Architectural Requirements
+## Quality requirements
+## Architectural Patterns
+## Design Patterns
+## Constraints
 
-# Trace-ability Matrix
+# Technology Requirements
