@@ -5,6 +5,8 @@ By means of a map, areas will be coloured in on the map to indicate the status o
 
 ## Class Diagram
 
+<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/14026724/239740904-11418272-eb9a-496e-93fb-2c3a363a7f01.png">
+
 ## User Story
 - ### Normal user
    - This user interacts with the maps.
@@ -52,8 +54,6 @@ then the user will be shown all the schedules for a particular area they wish to
 - Navigation
    - ETA based on loadshedding
    - Route alterations to avoid load shedding
-
-## Subsystems
 
 # Architectural Requirements
 ## Quality requirements
@@ -127,7 +127,14 @@ specific logic related to that functionality. The Microservices interact with th
 and store data.`
 
 ## Design Patterns
+   - Dependency Injection
+   - Template Method
+   - Observer
+   - Facade
 ## Constraints
+   - Display one loadsheading time sheet at a time.
+   - Show loadshedding statistics for one area at a time.
+   - Load *n* areas around the currently located area/searched are of the user.
 
 # Technology Requirements
 
