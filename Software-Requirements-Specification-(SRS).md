@@ -59,7 +59,7 @@ then the user will be shown all the schedules for a particular area they wish to
 ## Quality requirements
 ## Architectural Patterns
 **Microservices**: The application is divided into microservices, each responsible for specific functionalities. 
-<img alt="Microservice" img="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/c797d23c-01c8-4b12-b2d8-ecf5a5789e76">
+<img alt="Microservice" src="https://github-production-user-asset-6210df.s3.amazonaws.com/14026724/239741608-db3bd603-597e-474a-8a69-94b21ef616e0.png">
 <br/>
 **Model-View-Controller (MVC)**: The MVC pattern is implemented within each microservice to further organize
 and separate concerns. 
