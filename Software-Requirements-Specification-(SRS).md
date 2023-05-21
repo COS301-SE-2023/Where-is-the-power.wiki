@@ -59,14 +59,14 @@ then the user will be shown all the schedules for a particular area they wish to
 ## Quality requirements
 ## Architectural Patterns
 **Microservices**: The application is divided into microservices, each responsible for specific functionalities. 
-<img alt="Microservice" src="https://github-production-user-asset-6210df.s3.amazonaws.com/14026724/239741608-db3bd603-597e-474a-8a69-94b21ef616e0.png">
+<img alt="Microservice" width="50%" src="https://github-production-user-asset-6210df.s3.amazonaws.com/14026724/239741608-db3bd603-597e-474a-8a69-94b21ef616e0.png">
 <br/>
 **Model-View-Controller (MVC)**: The MVC pattern is implemented within each microservice to further organize
 and separate concerns. 
-<img alt="MVC" src="https://raw.githubusercontent.com/Codecademy/articles/0b631b51723fbb3cc652ef5f009082aa71916e63/images/mvc_process.svg">
+<img alt="MVC" width="50%" src="https://raw.githubusercontent.com/Codecademy/articles/0b631b51723fbb3cc652ef5f009082aa71916e63/images/mvc_process.svg">
 <br/>
 **Three-tier**: Front-end + API + Backend
-<img alt="3Tier" src="https://ucarecdn.com/83a9f601-0632-4fe9-b05f-185bb192235e/">
+<img alt="3Tier" width="50%" src="https://ucarecdn.com/83a9f601-0632-4fe9-b05f-185bb192235e/">
 
    - ### Maps and Geolocation Microservice
       - **Model**: `Represents the data structure and logic related to maps and geolocation. This includes storing and retrieving
