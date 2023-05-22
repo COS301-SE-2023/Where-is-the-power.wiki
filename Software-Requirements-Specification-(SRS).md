@@ -173,7 +173,3 @@ and store data.`
 <a href="https://aws.amazon.com/">
     <img alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </a>
-
-# Side note
-
-Remember to smile :)
