@@ -36,7 +36,7 @@ then the user will be shown all the schedules for a particular area they wish to
 # Functional Requirements
 ## Use Cases
 <div align="center">
-<img alt="UseCases" width="50%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/0077b124-207b-49a7-9e42-bc6005abe514">
+<img alt="UseCases" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/0077b124-207b-49a7-9e42-bc6005abe514">
 </div>
 
 ### Service Contracts
