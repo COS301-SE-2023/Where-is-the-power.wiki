@@ -5,7 +5,18 @@ By means of a map, areas will be coloured in on the map to indicate the status o
 
 ## Class Diagram
 
-<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/14026724/239740904-11418272-eb9a-496e-93fb-2c3a363a7f01.png">
+<div align="center">
+<img alt="Front-End" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/515ec63e-8fea-4bb7-889f-28ec87a11e0f">
+</div>
+
+<div align="center">
+<img alt="Back-End" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/f757f0bc-bf6a-4bef-a0cf-dc8bf5bfb248">
+</div>
+
+
+<div align="center">
+<img alt="BE" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/a9563f44-748c-44c8-9e37-9b54c9a2443b">
+</div>
 
 ## User Story
 - ### Normal user
