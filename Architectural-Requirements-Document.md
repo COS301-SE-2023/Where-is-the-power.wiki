@@ -36,5 +36,13 @@ The application needs to expand to in order to provide services for more areas. 
 ## Architrectural Design and Pattern
 
 ## Architectural Constraints
+### Limit locations to the city of Tshwane
+Becuase of the project delivarable time, it is not feasable to map the application to the whole of South Africa. 
+### Mapping data to spatial data 
+Not all the data we have will be represented becuase of the lack of spatial data. This leads to following point: suburb extensions would be exluded. 
+### Exclusion suburb extensions. 
+Example: instead of showing the load shedding schedules for Menlopark extension 3, we would only show Menlopark as a whole. 
+### Out of date Data
+We only have suburb data from the 2011 census
 
 ## Technology Choices
