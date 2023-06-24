@@ -6,6 +6,7 @@ This strategy breaks the system up into smaller factors which makes reasoning la
 
 ## Architectural Strategies
 ### Multitier Architecture
+Multitier allows the system to be broken up into tiers. The three main tiers the application will be broken up into will be the presentation tier, logic tier and data tier. This Architecture allows for technologies to be swapped out easily at different tiers. This is great for future proofing and scaling where is the power app as new technologies arise. 
 ### Model-View-Controller 
 MVC is mainly used for ease of control when working with GUIs (Frontend related). This will decompose the frontend by having models, views and controllers. This decomposition allows for views and controllers to be reusable and easily testable. 
 ### Service-Orientated Architecture
@@ -18,7 +19,7 @@ Since following the Decomposition Architectural Design strategy, the services or
 ### Mobility
 The application should work anywhere and at anytime.
 ### Usability
-The app should be usuable
+ It should be easy for the user to perform any desired action on the app. The task of selecting a place to navigate to should be easy for the user to do in a minimal number of  steps.
 ### Reusability
 The app should be reusable, such that users can use it more than once to find routes and access other services. 
 ### Efficiency 
