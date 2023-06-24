@@ -36,3 +36,22 @@ Example: instead of showing the load shedding schedules for Menlopark extension 
 We only have suburb data from the 2011 census
 
 ## Technology Choices
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/1667px-Figma-logo.svg.png" width="20"  height="25">
+Figma – To design wireframes and mockups for planning purposes.</p>
+
+Angular Ionic – Develop Front-End for mobile and desktop web 
+apps
+
+Rust Rocket – API, Reason for using Rust Rocket is guaranteed type 
+safety and speed.
+
+MongoDB – Database to store everything needed.
+
+AWS (Amazon Web Services) EC2 Hosting – Will do all our hosting 
+needs on a virtual Linux machine.
+
+GitHub – Used for version controlling the repository.
+
+GitHub Project Board – For project
+management, issue tracking and user stories.
