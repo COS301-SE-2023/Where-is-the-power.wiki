@@ -18,6 +18,8 @@ By means of a map, areas will be coloured in on the map to indicate the status o
 <img alt="BE" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/a9563f44-748c-44c8-9e37-9b54c9a2443b">
 </div>
 
+## User Characteristics
+
 ## User Story
 - ### Normal user
    - This user interacts with the maps.
