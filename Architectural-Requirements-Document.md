@@ -35,6 +35,17 @@ The application needs to expand to in order to provide services for more areas. 
 
 
 ## Architrectural Design and Pattern
+<div align="center">
+<img alt="Design" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/1c56a92f-4d3b-4e92-b3e3-65b9ba529d79">
+</div>
+
+<div align="center">
+<img alt="DesignP" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/d63e60a9-3e4d-41e8-bb2e-267d08f055e7">
+</div>
+
+<div align="center">
+<img alt="DesignP1" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/97fb99f6-c240-48bd-929b-053ecbedf7ab">
+</div>
 
 ## Architectural Constraints
 ### Limit locations to the city of Tshwane
