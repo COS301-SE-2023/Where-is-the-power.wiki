@@ -1,40 +1,40 @@
 # Architectural Requirements Document
 
 ## Architectural Design Strategy
-### Decomposition Strategy
+- ### Decomposition Strategy
 This strategy breaks the system up into smaller factors which makes reasoning large complex problems easier to maintain. This strategy will also allow for ease of reuasable code since the system will be decomposed into smaller parts. 
 
 ## Architectural Strategies
-### Multitier Architecture
+- ### Multitier Architecture
 Multitier allows the system to be broken up into tiers. The three main tiers the application will be broken up into will be the presentation tier, logic tier and data tier. This Architecture allows for technologies to be swapped out easily at different tiers. This is great for future proofing and scaling where is the power app as new technologies arise. 
-### Model-View-Controller 
+- ### Model-View-Controller 
 MVC is mainly used for ease of control when working with GUIs (Frontend related). This will decompose the frontend by having models, views and controllers. This decomposition allows for views and controllers to be reusable and easily testable. 
-### Service-Orientated Architecture
+- ### Service-Orientated Architecture
 Since following the Decomposition Architectural Design strategy, the services orientated architecture works best at decomposing the system into different services. This will allow the system to be broken up into different services that can do certain tasks. In the context of Where is the power, scraping loadshedding data from different parts of South Africa is difficult as each munacapility has unique ways of presenting data at different times. This means that having different loadshedding scrapers work in parallel will keep our system running efficiently. This architecure also allows for seperation of concerns regarding business logic.
 
 
 
 
 ## Architectural Quality Requirements
-### Mobility
+- ### Mobility
 The application should work anywhere and at anytime.
-### Usability
+- ### Usability
  It should be easy for the user to perform any desired action on the app. The task of selecting a place to navigate to should be easy for the user to do in a minimal number of  steps.
-### Reusability
+- ### Reusability
 The app should be reusable, such that users can use it more than once to find routes and access other services. 
-### Efficiency 
+- ### Efficiency 
 The application should be able to provide the user of his needs without the user having to wait for the application for a long time. 
-### Availabilty
+- ### Availabilty
 An uptime of atleast 90% is expected of the system.
-### Credibility
+- ### Credibility
 The user should be able to rely on the application to give accurate routes and accurate information on load shedding schedules. 
-### Security
+- ### Security
 One shouldn't be able to sniff and steal another's personal data. 
-### Scalability 
+- ### Scalability 
 The application needs to expand to in order to provide services for more areas. The database should be scalable to allow more data to come in.
 
 
-## Architrectural Design and Pattern
+## Architectural Design and Pattern
 
 <div align="center">
 <img alt="DesignP1" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/97fb99f6-c240-48bd-929b-053ecbedf7ab">
@@ -45,23 +45,29 @@ The application needs to expand to in order to provide services for more areas. 
 </div>
 
 <div align="center">
+<img alt="Design" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/6e0f1103-c3af-4e23-ada1-a8d66e146742">
+</div>
+
+
+<div align="center">
 <img alt="Design" width="75%" src="https://github.com/COS301-SE-2023/Where-is-the-power/assets/14026724/1c56a92f-4d3b-4e92-b3e3-65b9ba529d79">
 </div>
 
 
+
+
 ## Architectural Constraints
-### Limit locations to the city of Tshwane
+- ### Limit locations to the city of Tshwane
 Becuase of the project delivarable time, it is not feasable to map the application to the whole of South Africa. 
-### Mapping data to spatial data 
+- ### Mapping data to spatial data 
 Not all the data we have will be represented becuase of the lack of spatial data. This leads to following point: suburb extensions would be exluded. 
-### Exclusion suburb extensions. 
+- ### Exclusion suburb extensions. 
 Example: instead of showing the load shedding schedules for Menlopark extension 3, we would only show Menlopark as a whole. 
-### Out of date Data
+- ### Out of date Data
 We only have suburb data from the 2011 census
 
 ## Technology Choices
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/1667px-Figma-logo.svg.png" width="20"  height="25">
 Figma – To design wireframes and mockups for planning purposes.</p>
 
 Angular Ionic – Develop Front-End for mobile and desktop web 
