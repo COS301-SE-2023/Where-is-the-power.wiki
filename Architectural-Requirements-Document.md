@@ -17,21 +17,21 @@ Since following the Decomposition Architectural Design strategy, the services or
 
 ## Architectural Quality Requirements
 - ### Mobility
-The application should work anywhere and at anytime.
+The application should work anywhere and at anytime with a connected network. The app should be able to work on a desktop and/or a mobile environment.
 - ### Usability
- It should be easy for the user to perform any desired action on the app. The task of selecting a place to navigate to should be easy for the user to do in a minimal number of  steps.
+ The app should be intuitive enough so that the user can easily use it with out the need of a tutorial. The task of selecting a place to navigate to should be easy for the user to do in a minimal number of steps. What does green overlay mean (no loadshedding), Design choices will determine the usability factor.
 - ### Reusability
-The app should be reusable, such that users can use it more than once to find routes and access other services. 
+Code should be written in a modular manner, so that code can be reused later in the architecture if need by. This will remove the need for redundancy.
 - ### Efficiency 
-The application should be able to provide the user of his needs without the user having to wait for the application for a long time. 
+The system should be able to load data without costing to much Processing time on the user side. Load times for data should be optimized by sending small packets of data at time.
 - ### Availabilty
-An uptime of atleast 90% is expected of the system.
+An uptime of atleast 90% is expected of the system. 
 - ### Credibility
-The user should be able to rely on the application to give accurate routes and accurate information on load shedding schedules. 
+The user should be able to rely on the application to give accurate routes and accurate information on load shedding schedules. The system should check the loadshedding times from verified sources frequently (Every 30 min)
 - ### Security
-One shouldn't be able to sniff and steal another's personal data. 
+The system should not be exposing data so easily. Sensitive data should be encrypted (Registered users)
 - ### Scalability 
-The application needs to expand to in order to provide services for more areas. The database should be scalable to allow more data to come in.
+The system should easily be able to pick up more areas (easily) as more web scrapers get loadshedding data from different municipalities. Data should be normalised so that there is consistency when scaling up. 
 
 
 ## Architectural Design and Pattern
@@ -54,21 +54,19 @@ The application needs to expand to in order to provide services for more areas. 
 </div>
 
 
-
-
 ## Architectural Constraints
 - ### Limit locations to the city of Tshwane
-Becuase of the project delivarable time, it is not feasable to map the application to the whole of South Africa. 
+Due to the manual labour and domain knowledge required for spatial mapping, the system will cater for a sample size of South Africa. Time is also a factor as the durationg of the capstone project is limited.
 - ### Mapping data to spatial data 
-Not all the data we have will be represented becuase of the lack of spatial data. This leads to following point: suburb extensions would be exluded. 
-- ### Exclusion suburb extensions. 
+Not all the data we have will be represented becuase of the lack of spatial data. This leads to following point: suburb extensions would be excluded. 
+- ### Exclude suburb extensions. 
 Example: instead of showing the load shedding schedules for Menlopark extension 3, we would only show Menlopark as a whole. 
 - ### Out of date Data
-We only have suburb data from the 2011 census
+All spatial map data used in the system uses a census that was conducted in 2011 (12 years dated).
 
 ## Technology Choices
 
-Figma – To design wireframes and mockups for planning purposes.</p>
+Figma – To design wireframes and mockups for planning purposes.
 
 Angular Ionic – Develop Front-End for mobile and desktop web 
 apps
