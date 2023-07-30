@@ -47,6 +47,9 @@ select the type of report issue and fill in other details and send off a report.
 particular area,so that I don’t have to use a separate app to do so.
 Given the user’s desire to view the schedules, when the user clicks the schedule tab,
 then the user will be shown all the schedules for a particular area they wish to see.
+   - As a South African, I would like to see on my map which areas have loadshedding so I can plan my trip.
+   - As a South African, I would like to report on issues in my area regarding stolen cables such that I can inform my community on outages
+   - As a user I would like to save places on the map so that I can easily access them
 
 # Functional Requirements
 ## Use Cases
@@ -69,13 +72,25 @@ then the user will be shown all the schedules for a particular area they wish to
    - Heatmap of reports
    - A report is valid for 30 minutes and requires a new report
    - Ask user if report is still valid
-
 - Navigation
    - ETA based on loadshedding
    - Route alterations to avoid load shedding
+   - Plan trip
+   - Cancel trip
+   - Updating trip
+ - Statistics
+   - Display Daily loadshedding graph
+   - Display weekly loadshedding graph
 
 # Architectural Requirements
 ## Quality requirements
+  - Reliability
+  - Consistency
+  - Usability
+  - Maintainability 
+  - Scalability   
+  - Mobility
+  - Reusability
 ## Architectural Patterns
 **Microservices**: The application is divided into microservices, each responsible for specific functionalities. <br/>
 <div align="center"> 
