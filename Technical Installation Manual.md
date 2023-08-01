@@ -1,7 +1,7 @@
-## Introduction
-Where is the power is a web app accessible on mobile and desktop that gives the user a map overlay of areas where loadshedding is currently happening, to help assist users navigate their routes through these dark times. To get a local instance of the system running on your personal computer, you need to start the backend and the frontend independantly. 
+# Introduction
+Where is the power is a web app accessible on mobile and desktop that gives the user a map overlay of areas where loadshedding is currently happening, to help assist users navigate their routes through these dark times. To get a local instance of the system running on your personal computer, you need to start the backend and the frontend independantly. Database is classified currently. 
 
-## Prerequisites
+# Prerequisites
 Before installing the system, ensure you have the following prerequisites installed:
 
 1. Node - Version 16
@@ -13,7 +13,7 @@ Before installing the system, ensure you have the following prerequisites instal
     `npm install -g @ionic/cli`
     [more info](https://ionicframework.com/docs/intro/cli)
 
-## Installation
+# Installation
 Follow the steps below to install and run the system:
 
 1. Clone the master branch of the repository from GitHub:
